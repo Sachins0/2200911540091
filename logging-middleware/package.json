@@ -1,0 +1,20 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Backend logging middleware for test evaluation",
+  "main": "src/logger.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "register": "node scripts/register.js",
+    "test-logger": "node src/test-logger.js",
+    "test-usage": "node src/examples/usage.js"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
