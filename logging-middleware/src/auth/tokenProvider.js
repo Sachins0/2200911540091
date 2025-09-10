@@ -14,7 +14,9 @@ async function getAuthToken() {
     return tokenCache.token;
   }
 
+
   try {
+    console.log('Test Server Base URL:', process.env.ACCESS_CODE);
     const response = await axios.post(`${process.env.TEST_SERVER_BASE_URL}/auth`, {
       email: "sachins.ssingh0@gmail.com",      // Same as registration
       name: "Sachin Singh",                      // Same as registration
