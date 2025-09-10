@@ -35,7 +35,6 @@ async function testRealScenario() {
   console.log('\n✅ Real scenario test completed!');
 }
 
-// Run tests
 async function runAllTests() {
   try {
     await testAllLogLevels();

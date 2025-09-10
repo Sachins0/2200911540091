@@ -9,7 +9,6 @@ const app = express();
 app.use(bodyParser.json());
 app.use(cors());
 
-// Import routes
 const shortenerRoutes = require('./routes/shortener');
 app.use('/', shortenerRoutes);
 

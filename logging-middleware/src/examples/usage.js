@@ -1,6 +1,5 @@
 const { logger } = require('../logger');
 
-// Example: Express route handler
 async function createUser(req, res) {
   try {
     await logger.info('handler', 'User creation request received');
@@ -8,10 +7,8 @@ async function createUser(req, res) {
     const userData = req.body;
     await logger.debug('controller', `Processing user: ${JSON.stringify(userData)}`);
     
-    // Simulate database operation
     await logger.info('db', 'Connecting to user database');
     
-    // Simulate business logic
     if (!userData.email) {
       await logger.warn('handler', 'Missing email in user data');
       return res.status(400).json({ error: 'Email required' });

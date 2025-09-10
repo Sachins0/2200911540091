@@ -39,7 +39,6 @@ router.post('/shorturls', async (req, res) => {
       return res.status(400).json({ error: 'Shortcode must be alphanumeric, 4-30 chars' });
     }
   } else {
-    // Ensure generated code is unique
     while (await Url.findOne({ shortCode: finalShortCode })) {
       finalShortCode = nanoid(6);
     }
@@ -63,7 +62,6 @@ router.post('/shorturls', async (req, res) => {
   }
 });
 
-// Redirect Endpoint
 router.get('/:shortCode', async (req, res) => {
   const { shortCode } = req.params;
   try {

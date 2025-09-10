@@ -9,7 +9,6 @@ let tokenCache = {
 async function getAuthToken() {
   const now = Math.floor(Date.now() / 1000);
   
-  // Return cached token if still valid (with 30s buffer)
   if (tokenCache.token && now < tokenCache.expiresAt - 30) {
     return tokenCache.token;
   }
@@ -18,9 +17,9 @@ async function getAuthToken() {
   try {
     console.log('Test Server Base URL:', process.env.ACCESS_CODE);
     const response = await axios.post(`${process.env.TEST_SERVER_BASE_URL}/auth`, {
-      email: "sachins.ssingh0@gmail.com",      // Same as registration
-      name: "Sachin Singh",                      // Same as registration
-      rollNo: "2200911540091",                  // Same as registration
+      email: "sachins.ssingh0@gmail.com",      
+      name: "Sachin Singh",                 
+      rollNo: "2200911540091",                  
       accessCode: process.env.ACCESS_CODE,
       clientID: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET
