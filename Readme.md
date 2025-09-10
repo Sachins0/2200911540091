@@ -3,10 +3,10 @@
 A robust backend service that creates shortened URLs with custom shortcodes, expiration handling, and redirection capabilities.
 
 ## Tech Stack
-- **Node.js & Express** - REST API framework
-- **MongoDB & Mongoose** - Database and ODM
-- **Custom Logging Middleware** - Structured logging with authentication
-- **NanoID** - Unique shortcode generation
+- **Node.js & Express**
+- **MongoDB & Mongoose** 
+- **Custom Logging Middleware**
+- **NanoID** 
 
 ## API Endpoints
 
